@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Plans / Pricing Options</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <h1>Our Plans</h1>
+        <p class="subtitle">Choose the right plan for your growth</p>
+    </header>
+    <main>
+        <section class="toggle-section">
+            <label class="toggle-label">
+                <span>Monthly</span>
+                <input type="checkbox" id="togglePricing">
+                <span class="slider"></span>
+                <span>Yearly</span>
+            </label>
+        </section>
+        <section class="pricing-section">
+            <div class="pricing-cards">
+                <div class="card" data-plan="starter">
+                    <div class="badge">Free</div>
+                    <h2>Starter</h2>
+                    <p class="price" data-monthly="$0" data-yearly="$0">$0<span>/month</span></p>
+                    <ul>
+                        <li>Basic features</li>
+                        <li>Email support</li>
+                        <li>Single user</li>
+                        <li>Community access</li>
+                    </ul>
+                    <button class="choose-btn">Choose Plan</button>
+                </div>
+                <div class="card popular" data-plan="professional">
+                    <div class="badge popular-badge">Most Popular</div>
+                    <h2>Professional</h2>
+                    <p class="price" data-monthly="$49" data-yearly="$490">$49<span>/month</span></p>
+                    <ul>
+                        <li>All Starter features</li>
+                        <li>Priority support</li>
+                        <li>Up to 5 users</li>
+                        <li>Advanced analytics</li>
+                        <li>Custom integrations</li>
+                    </ul>
+                    <button class="choose-btn">Choose Plan</button>
+                </div>
+                <div class="card" data-plan="premium">
+                    <div class="badge">Premium</div>
+                    <h2>Premium</h2>
+                    <p class="price" data-monthly="$99" data-yearly="$990">$99<span>/month</span></p>
+                    <ul>
+                        <li>All Professional features</li>
+                        <li>Dedicated manager</li>
+                        <li>Unlimited users</li>
+                        <li>24/7 support</li>
+                        <li>API access</li>
+                    </ul>
+                    <button class="choose-btn">Choose Plan</button>
+                </div>
+            </div>
+        </section>
+    </main>
+    <button id="scrollTopBtn" title="Go to top">&#8679;</button>
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Plan Selected</h2>
+            <p id="modalPlanName"></p>
+            <button id="modalCloseBtn">Close</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
